@@ -1,0 +1,4 @@
+|sl.no |project/idea|functions/working|components|mechanism/principle|link/cite|team member roll num & name|
+|------|------------|-----------------|----------|-------------------|---------|---------------------------|
+|1|Drumming men kinetic sculpture|the men hit tin cans,making sound|Thick plywood and dowel rods |It works using a crank to move a camshaft-like mechanism which pushes down on levers ,which raise the mens arms|instructables.com |KEERTI DASARADDI Roll no350 team 9
+|2|swing stick pendulum|This works by mimicking a perpetual motion device through electrical currents and electromagnetic fields|electrical coils,neodym magnets|electromagnetism| https://youtu.be/Dp_KCsiNVcM|KEERTI DASRADDI Roll no-350,team-9|
