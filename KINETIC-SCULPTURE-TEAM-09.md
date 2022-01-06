@@ -6,6 +6,12 @@ TEAM MEMBERS
 |03|Keerti Dasreddy|350|
 |04|Anurag Parvatgoudar|317|
 
+PROJECT IDEAS BY GROUP MEMBERS
+
+|sl.no|project/idea|functions/working|components|mechanisms/principle|link/cite|team member roll number & name|
+|-----|------------|-----------------|----------|--------------------|---------|------------------------------|
+|01|floral kinetic sculpture|Rotating|motor, cardboard, paint, nylon thread,plastic washers, nails&screw etc|Rotary drive mechanism|youtube https://youtu.be/yn8G0sZcOPg|Roll no 301 & name Anusha Angadi|
+|02|weight lifting sculpture|see sawing|wood, metal, steel etc|Rack and Pinion|YouTube https://youtu.be/KEMU63Cuo_k |roll no 301 & name Anusha angadi|
 
 NEED STATEMENT
 Kinetic sculpture: Automated models that can be kept in city entance, home , office entrance and in hotels. to create asthetically appealing environment.
