@@ -1,8 +1,8 @@
 |Sl.no.|Subfunctions|Means1|Means2|Means3|Means4|
 |------|------------|------|------|------|------|
-|1|Accept the response|Switch|Voice control|Mobile app|Touchscreen|
+|1|Accept the response|Switch ![](https://image.shutterstock.com/image-photo/electrical-switch-on-white-wall-260nw-705246373.jpg)|Voice control ![](http://i.imgur.com/c8j1hwA.png)|Mobile app ![](https://img.etimg.com/thumb/msid-46065504,width-300,imgsize-52163,,resizemode-4,quality-100/.jpg)|Touchscreen ![](https://5.imimg.com/data5/MJ/CG/MY-6020337/21-5-500x500.jpg)|
 |2|Patterns|floral art|Zinnia sculpture|Marble kinetic sculpture|
-|3|Display response|Buzzer|Led light|Speaker|Screen|
-|4|Choose direction|Infrared sensor|Remote|Voice control|Proximol sensor|
+|3|Display response|Buzzer ![](https://m.media-amazon.com/images/I/21eVi5BGyZL.jpg)|Led light ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/RBG-LED.jpg/800px-RBG-LED.jpg)|Speaker ![](https://static.bhphotovideo.com/explora/sites/default/files/styles/top_shot/public/23100-topshot1.jpg?itok=X3PBJlTv)|Screen ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn1oZcXGQQ6LepDDBdBDSKDUF5mX2euxDIMA&usqp=CAU)|
+|4|Choose direction|Infrared sensor ![](https://5.imimg.com/data5/QH/MZ/FF/SELLER-43948449/ir-infrared-obstacle-avoidance-sensor-module-for-arduino-500x500.jpg)|Remote ![](https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/MM4T2?wid=1144&hei=1144&fmt=jpeg&qlt=80&.v=1588353628789)|Voice control ![](https://fowmedia.com/wp-content/uploads/2018/05/Voice-Control-Coming-to-a-Conference-Room-Near-You-e1525206508789-1280x720.jpg)|Proximol sensor ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZkaEb0ZjFwVBUu8qWSgSUdlUkx95r_ESduA8C8oNs9H7hEaeCSXTY0IN2xjH7EYVu0f0&usqp=CAU)|
 |5|Choose speed|Motor|Stepper motor|BLDC Motor|Servo motor|
 |6|Turn off the device|Switch|Voice sensor|remote control|Timer based turn off|
