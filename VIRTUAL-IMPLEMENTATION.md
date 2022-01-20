@@ -1,6 +1,5 @@
-|SUBSYSTEMS|NAME|
-|----------|----|
-|led |Anurag|
-|Base and support|Anusha|
-|Pulley|chetan|
-|Blades and axle|keerti|
+|Sl.no.|Names|Subsystems|
+|1|Anurag|Base and Pillar|
+|2|Chetan| Blades|
+|3|Anusha|Motor and axle|
+|4|Keerti|Disc| 
