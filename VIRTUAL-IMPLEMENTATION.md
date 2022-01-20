@@ -1,6 +1,6 @@
 |SUBSYSTEMS|NAME|
 |----------|----|
-|led|Anurag|
-|LDR|Anusha|
-|push button|chetan|
+|led and Blades|Anurag|
+|Base and support|Anusha|
+|Pulley|chetan|
 |moving unit|keerti|
