@@ -41,7 +41,7 @@ Final torque=T*FOS
             =2.08kgcm
 
 
-Comparing with DC geared motor specification the required DC motor is with 30RPM rated at 12v.
+Comparing with DC geared motor specification the required DC motor is with 60RPM rated at 12v.
 
 
 
